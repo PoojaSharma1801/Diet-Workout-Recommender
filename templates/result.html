@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Personalized Recommendations</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome/css/font-awesome.min.css" rel="stylesheet">
+    <style>
+        body {
+            background: linear-gradient(135deg, #8ab9e8, #b4e0f4);
+            font-family: 'Arial', sans-serif;
+        }
+        .container {
+            max-width: 900px;
+            margin: 50px auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+            padding: 20px;
+        }
+        .header {
+            text-align: center;
+            background: linear-gradient(135deg, #f36936, #f19841);
+            color: white;
+            padding: 20px 10px;
+            border-radius: 20px 20px 0 0;
+        }
+        .header h1 {
+            font-size: 2.5rem;
+        }
+         .content {
+            padding: 20px;
+        }
+        .section {
+            margin-bottom: 20px;
+        }
+        .section h2 {
+            color: #f36936;
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+        }
+        .section ul {
+            list-style-type: disc;
+            padding-left: 20px;
+        }
+        .btn-back {
+            display: block;
+            margin: 20px auto;
+            background: linear-gradient(135deg, #f8a555, #f36936);
+            color: white;
+            padding: 10px 20px;
+            font-size: 1.2rem;
+            border: none;
+            border-radius: 10px;
+            text-align: center;
+            text-decoration: none;
+        }
+        .btn-back:hover {
+            background: linear-gradient(135deg, #e83f08, #b35c02);
+            text-decoration: none;
+        }
+        .navbar {
+            background-color: #f36936;
+            padding: 5px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .navbar a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+        }
+
+           footer {
+            text-align: center;
+            margin-top: 20px;
+            color: #555;
+            font-size: 0.9rem;
+        }
+        footer a {
+            color: #ff8c42;
+            text-decoration: none;
+        }
+        footer a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <a href='/index' class="btn-back">Back</a>
+    </nav>
+
+
+    <div class="container">
+        <div class="header">
+            <h1>Your Recommendations</h1>
+            <p>Tailored to your preferences and health data</p>
+        </div>
+        <div class="content">
+            {% for section, items in recommendations.items() %}
+            <div class="section">
+                <h2>{{ section }}</h2>
+                <ul>
+                    {% for item in items %}
+                    <li>{{ item }}</li>
+                    {% endfor %}
+                </ul>
+            </div>
+            {% endfor %}
+        </div>
+        <a href="/" class="btn-back">Back to Home</a>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 Diet Recommendation System | <a href="#">Privacy Policy</a></p>
+    </footer>
+
+
+</body>
+</html>

@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Diet & Workout Recommendation System</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-image: url('https://plus.unsplash.com/premium_photo-1663847014190-4f6c0e190364?q=80&w=1770&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
+            background-size: cover;
+            background-attachment: fixed;
+            background-position: center;
+            color: #fff;
+            margin: 0;
+            padding: 0;
+        }
+
+        .navbar {
+            background-color: rgba(0, 0, 0, 0.75);
+            padding: 20px 20px;
+        }
+
+        .navbar a {
+            color: #ffcc00;
+            text-decoration: none;
+            margin-right: 15px;
+            font-weight: 600;
+        }
+
+        .navbar a:hover {
+            color: #fff;
+        }
+
+        .hero {
+            background-color: rgba(0, 0, 0, 0.4);
+            height: 280px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            color: #fddb8a;
+            margin: 10px;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin: 10px 0 0;
+        }
+
+        .header-section {
+            text-align: center;
+            padding: 20px 10px;
+            background-color: rgba(0, 0, 0, 0.4);
+            margin-top: 50px;
+            margin-bottom: 20px;
+        }
+
+        .header-section h1 {
+            font-size: 3.1rem;
+            margin-bottom: 15px;
+            color: #fddb8a;
+        }
+
+        .header-section p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+        }
+
+       .team-section {
+            padding: 10px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .team-section h1 {
+            text-align: center;
+            color: #faea86;
+            margin-bottom: 40px;
+        }
+
+        .team-cards {
+            display: flex;
+            justify-content: left;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .team-card {
+            background-color: rgba(0, 0, 0, 0.8); /* Maintain the original card background */
+            text-align: center;
+            padding: 20px;
+            border-radius: 10px;
+            width: 240px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .team-card img {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            margin-bottom: 15px;
+        }
+
+        .team-card h3 {
+            font-size: 1.4rem;
+            margin: 10px 0;
+        }
+
+        .team-card p {
+            font-size: 1rem;
+            color: #fff;
+        }
+
+
+        .team-card:nth-child(1) {
+            background-color: #6a93ad;
+        }
+
+        .team-card:nth-child(2) {
+            background-color: #c8a76e;
+        }
+        .team-card:nth-child(3) {
+            background-color: #f86e59;
+        }
+        .team-card:nth-child(4) {
+            background-color: #855252;
+        }
+
+        footer {
+            text-align: center;
+            padding: 0px;
+            background-color: rgba(0, 0, 0, 0.85);
+            color: #ffcc00;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <a href="/">Home</a>
+        <a href="/about">About Us</a>
+        <a href="/contact">Contact</a>
+        <a href="/login">Login</a>
+         <a href="#" id="profile-icon"><i class="fas fa-user-circle"></i></a>
+    </nav>
+
+    <header class="hero">
+        <div class="container">
+            <h1>Welcome to Our Journey</h1>
+            <p>Discover who we are and what drives us.</p>
+        </div>
+    </header>
+
+    <div class="header-section">
+        <h1>About Us</h1>
+        <p>
+            Our Diet & Workout Recommendation System is designed to empower users to achieve their health goals with personalized recommendations.
+            We are a group of passionate developers who have come together to bring this innovative solution to life.
+            Our mission is to simplify healthy living through technology.
+        </p>
+    </div>
+<section class="team-section">
+        <h1 style="text-align: center;font-size: 2.2rem; color: #faea86;">Meet Our Team</h1>
+        <div class="team-cards">
+            <!-- Team Member 1 -->
+            <div class="team-card">
+                <img src="image/pooja.jpg" alt="Pooja Sharma">
+                <h3>Pooja Sharma</h3>
+                <p><strong>Frontend Developer</strong></p>
+                <p>+91 6367136288</p>
+                <p>pp4776501@gmail.com</p>
+            </div>
+            <!-- Team Member 2 -->
+            <div class="team-card">
+                <img src="image/nandini.jpg" alt="Nandini Kumari">
+                <h3>Nandini Kumari</h3>
+                <p><strong>Backend Developer</strong></p>
+                <p>+91 7004216804</p>
+                <p>nandinikumari123@gmail.com</p>
+            </div>
+            <!-- Team Member 3 -->
+            <div class="team-card">
+                <img src="image/sam.jpg" alt="Samiksha Sharma">
+                <h3>Samiksha Sharma</h3>
+                <p><strong>Backend Developer</strong></p>
+                <p>+91 6367393987</p>
+                <p>samikshasharma123@gmail.com</p>
+            </div>
+            <!-- Team Member 4 -->
+            <div class="team-card">
+                <img src="image/siddhi.jpg" alt="Siddhi Agrawal">
+                <h3>Siddhi Agrawal</h3>
+                <p><strong>Frontend Developer</strong></p>
+                <p>+91 7737148574</p>
+                <p>siddhiagrawal123@gmail.com</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Diet & Workout Recommendation System. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>

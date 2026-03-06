@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Arial', sans-serif;
+              background-image: url('https://static.vecteezy.com/system/resources/previews/036/594/856/large_2x/ai-generated-cooking-class-advertisment-background-with-copy-space-free-photo.jpg');
+            background-size: cover;
+            background-position: center;
+            height: 100vh;
+            color: #fff;
+            display: flex;
+            flex-direction: column;
+        }
+        .navbar {
+            padding: 10px;
+            background-color: rgba(0, 0, 0, 0.8);
+        }
+        .navbar a {
+            color: #fff;
+            text-decoration: none;
+            padding: 14px 20px;
+        }
+        .navbar a:hover {
+            background-color: #ff6b6b;
+        }
+        .logo {
+            font-size: 1.8rem;
+            font-family: 'Great Vibes', cursive;
+            color: #ffc3a0;
+            margin-right: auto;
+        }
+
+        .signup-container {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        .signup-form {
+            background: linear-gradient(135deg, #efa17a, #d57355);
+            color: #fff;
+            padding: 40px;
+            border-radius: 15px;
+            width: 400px;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+        }
+        .signup-form h3 {
+            text-align: center;
+            margin-bottom: 25px;
+            font-size: 1.8rem;
+            color: #fff;
+        }
+        .signup-form input {
+            width: 100%;
+            margin-bottom: 20px;
+            padding: 12px 15px;
+            border: none;
+            border-radius: 50px;
+            font-size: 1rem;
+            background-color: #fff;
+            color: #333;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            outline: none;
+            transition: all 0.3s ease;
+        }
+        .signup-form input:focus {
+            background-color: #ffe8e8;
+            box-shadow: 0 4px 12px rgba(255, 107, 107, 0.4);
+        }
+        .signup-form button {
+            background-color: #d33535;
+            color: #fff;
+            width: 100%;
+            padding: 12px;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.2rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 6px 12px rgba(255, 107, 107, 0.5);
+        }
+        .signup-form button:hover {
+            background-color: #a53232;
+            box-shadow: 0 8px 16px rgb(143, 42, 42);
+        }
+        .signup-form .social-icons {
+            text-align: center;
+            margin-top: 20px;
+        }
+        .signup-form .social-icons i {
+            margin: 0 10px;
+            font-size: 1.5rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            color: #fff;
+        }
+        .signup-form .social-icons i:hover {
+            color: #ffe8e8;
+        }
+        .signup-form p {
+            text-align: center;
+            margin-top: 20px;
+            font-size: 1rem;
+            color: #fff;
+        }
+        .signup-form p a {
+            color: #ffe8e8;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .signup-form p a:hover {
+            color: #ff6b6b;
+        }
+
+        footer {
+            background-color: rgba(0, 0, 0, 0.8);
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar d-flex">
+        <div class="logo">Diet Recommender</div>
+        <div>
+            <a href="/">Home</a>
+            <a href="/about">About Us</a>
+            <a href="/contact">Contact</a>
+            <a href="/login">Login</a>
+             <a href="#" id="profile-icon"><i class="fas fa-user-circle"></i></a>
+        </div>
+    </nav>
+
+    <!-- Signup Form -->
+    <div class="signup-container">
+        <div class="signup-form">
+            <h3>Create Your Account</h3>
+            <form action="/signup" method="post">
+                <input type="text" name="username" placeholder="Enter Your Name" required>
+                <input type="email" name="email" placeholder="Enter Your Email" required>
+                <input type="password" name="password" placeholder="Enter Password" required>
+                <button type="submit">Sign Up</button>
+            </form>
+            <div class="social-icons">
+                <i class="fab fa-google" title="Sign Up with Google"></i>
+                <i class="fab fa-facebook" title="Sign Up with Facebook"></i>
+                <i class="fab fa-twitter" title="Sign Up with Twitter"></i>
+            </div>
+            <p class="mt-3">Already have an account? <a href="login.html">Login</a></p>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2024 Diet Recommender. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

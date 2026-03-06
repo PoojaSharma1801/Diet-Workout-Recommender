@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Arial', sans-serif;
+            background-image: url('https://static.vecteezy.com/system/resources/previews/036/594/856/large_2x/ai-generated-cooking-class-advertisment-background-with-copy-space-free-photo.jpg');
+            background-size: cover;
+            background-position: center;
+            height: 100vh;
+            color: #fff;
+            display: flex;
+            flex-direction: column;
+        }
+        .navbar {
+            padding: 10px;
+            background-color: rgba(0, 0, 0, 0.8);
+        }
+        .navbar a {
+            color: #fff;
+            text-decoration: none;
+            padding: 14px 20px;
+        }
+        .navbar a:hover {
+            background-color: #ff6b6b;
+        }
+        .logo {
+            font-size: 1.8rem;
+            font-family: 'Great Vibes', cursive;
+            color: #fddb8a;
+            margin-right: auto;
+        }
+
+        .login-container {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        .login-form {
+            background: linear-gradient(135deg, #7ce481, #2f8a34);
+            color: #fff;
+            padding: 40px;
+            border-radius: 15px;
+            width: 400px;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+        }
+        .login-form h3 {
+            text-align: center;
+            margin-bottom: 25px;
+            font-size: 1.8rem;
+            color: #fff;
+        }
+        .login-form input {
+            width: 100%;
+            margin-bottom: 20px;
+            padding: 12px 15px;
+            border: none;
+            border-radius: 50px;
+            font-size: 1rem;
+            background-color: #fff;
+            color: #333;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            outline: none;
+            transition: all 0.3s ease;
+        }
+        .login-form input:focus {
+            background-color: #ffe8e8;
+            box-shadow: 0 4px 12px rgba(255, 107, 107, 0.4);
+        }
+        .login-form button {
+            background-color: #ff3d3d;
+            color: #fff;
+            width: 100%;
+            padding: 12px;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.2rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 6px 12px rgba(255, 107, 107, 0.5);
+        }
+        .login-form button:hover {
+            background-color: #d55d4b;
+            box-shadow: 0 8px 16px rgba(255, 61, 61, 0.7);
+        }
+
+        .social-icons {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 20px;
+        }
+        .social-icons i {
+            font-size: 24px;
+            cursor: pointer;
+            transition: transform 0.3s;
+        }
+        .social-icons i:hover {
+            transform: scale(1.1);
+        }
+
+        footer {
+            background-color: rgba(0, 0, 0, 0.8);
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar d-flex">
+        <div class="logo">Diet Recommender</div>
+        <div>
+            <a href="/">Home</a>
+            <a href="/about">About Us</a>
+            <a href="/contact">Contact</a>
+            <a href="/signup">Sign Up</a>
+             <a href="#" id="profile-icon"><i class="fas fa-user-circle"></i></a>
+        </div>
+    </nav>
+
+    <!-- Login Form -->
+    <div class="login-container">
+        <div class="login-form">
+            <h3>Login</h3>
+            <form action="/login" method="post">
+                <input type="email" name="email" placeholder="Enter Your Email" required>
+                <input type="password" name="password" placeholder="Enter Password" required>
+                <button type="submit">Login</button>
+            </form>
+            <div class="social-icons">
+                <i class="fab fa-google" title="Sign Up with Google"></i>
+                <i class="fab fa-facebook" title="Sign Up with Facebook"></i>
+                <i class="fab fa-twitter" title="Sign Up with Twitter"></i>
+            </div>
+            <p class="mt-3">Already have an account? <a href="signup.html">Sign Up</a></p>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2024 Diet Recommender. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>
